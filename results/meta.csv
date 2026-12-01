@@ -1,0 +1,12 @@
+seed,12345
+trials_per_group,2800
+epochs,30
+lr,0.05
+test_accuracy,0.9610
+conf_threshold_tau,0.978617
+freivalds_rel_tol,0.00001
+clean_false_alarm_conf_%,7.90
+clean_false_alarm_freivalds_%,0.00
+overhead_conf_%,0.51
+overhead_freivalds_%,8.62
+node,v26.14.0

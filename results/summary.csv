@@ -1,0 +1,5 @@
+group,n,harmful_rate_%,nonfinite,conf_caught_%,conf_CI95,freivalds_caught_%,freivalds_CI95,conf_false_alarm_on_harmless_%,freivalds_false_alarm_on_harmless_%
+sign,2800,3.4,0,73.4,63.7-81.3,100.0,96.1-100.0,8.5,100.0
+exponent,2800,12.8,103,34.2,29.4-39.2,100.0,98.9-100.0,8.4,99.9
+mantissa_high,2800,0.0,0,NA,NA,NA,NA,7.0,86.2
+mantissa_low,2800,0.0,0,NA,NA,NA,NA,8.3,0.8
